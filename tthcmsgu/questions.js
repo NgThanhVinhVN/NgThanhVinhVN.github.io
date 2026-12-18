@@ -50,13 +50,13 @@ window.QUESTIONS = {
     { "id": 6, "question": "Đại hội đại biểu lần thứ mấy của Đảng đã nhấn mạnh rằng, phải “kiên định chủ nghĩa Mác-Lênin, tư tưởng Hồ Chí Minh, vận dụng sáng tạo và phát triển phù hợp với thực tiễn Việt Nam”?",
       "options": [
         { "id": "A", "text": "Đại hội đại biểu toàn quốc lần thứ X", "correct": false },
-        { "id": "B", "text": "Đại hội đại biểu toàn quốc lần thứ XII", "correct": true },
+        { "id": "B", "text": "Đại hội đại biểu toàn quốc lần thứ XII", "correct": false },
         { "id": "C", "text": "Đại hội đại biểu toàn quốc lần thứ VI", "correct": false },
-        { "id": "D", "text": "Đại hội đại biểu toàn quốc lần thứ XIII", "correct": false }
-      ], "answer": "B",
-      "explanation": "Đảng Cộng sản Việt Nam đã nhấn mạnh phải “kiên định chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh, vận dụng sáng tạo và phát triển phù hợp với thực tiễn Việt Nam” tại Đại hội XII (2016)." },
+        { "id": "D", "text": "Đại hội đại biểu toàn quốc lần thứ XIII", "correct": true }
+      ], "answer": "D",
+      "explanation": "Văn kiện Đại hội XIII (2021) nhấn mạnh quan điểm chỉ đạo xuyên suốt là phải kiên định và vận dụng, phát triển sáng tạo chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh phù hợp với thực tiễn Việt Nam." },
 
-    { "id": 7, "question": "“Luận cương của Lênin làm cho tôi rất cảm động, phấn khởi, sáng tỏ, tin tưởng biết bao? Tôi vui mừng đến phát khóc lên... Hỡi đồng bào bị đọa đày đau khổ! Đây là cái cần thiết cho chúng ta, đây là con đường giải phóng chúng ta!”. Nguyễn Ái Quốc nói câu ấy khi đang ở đâu?",
+    { "id": 7, "question": "Luận cương của Lênin làm cho tôi rất cảm động, phấn khởi, sáng tỏ, tin tưởng biết bao? Tôi vui mừng đến phát khóc lên. Ngồi một mình trong buồng mà tôi nói to lên như đang nói trước quần chúng đông đảo: “Hỡi đồng bào bị đọa đày đau khổ! Đây là cái cần thiết cho chúng ta, đây là con đường giải phóng chúng ta!”. Nguyễn Ái Quốc nói câu ấy khi đang ở đâu?",
       "options": [
         { "id": "A", "text": "Paris, Pháp", "correct": true },
         { "id": "B", "text": "Quảng Châu, Trung Quốc", "correct": false },
@@ -569,7 +569,7 @@ window.QUESTIONS = {
       ], "answer": "A",
       "explanation": "Đây là lời căn dặn nổi tiếng của Bác nhân kỷ niệm 20 năm ngày thành lập Quân đội nhân dân Việt Nam (22/12/1964). Trong đề gốc ghi năm 1985 là lỗi đánh máy." },
 
-    { "id": 64, "question": "“Trước hết phải có Đảng cách mệnh để trong thì vận động và tổ chức dân chúng, ngoài thì liên lạc với dân tộc bị áp bức và vô sản giai cấp mọi nơi” — câu trên trích từ tác phẩm nào?",
+    { "id": 64, "question": "“Trước hết phải có Đảng cách mệnh để trong thì vận động và tổ chức dân chúng, ngoài thì liên lạc với dân tộc bị áp bức và vô sản giai cấp mọi nơi”.",
       "options": [
         { "id": "A", "text": "V.I.Lê nin và Phương Đông", "correct": false },
         { "id": "B", "text": "Đây “công lý” của thực dân Pháp ở Đông Dương", "correct": false },
