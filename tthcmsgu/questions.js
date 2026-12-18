@@ -105,9 +105,9 @@ window.QUESTIONS = {
       "options": [
         { "id": "A", "text": "HCM là anh hùng giải phóng của dân tộc và là nhà văn hóa lớn của thế giới", "correct": false },
         { "id": "B", "text": "HCM là anh hùng giải phóng dân tộc của VN", "correct": false },
-        { "id": "C", "text": "HCM là anh hùng giải phóng của dân tộc và nhà văn hóa kiệt xuất của VN", "correct": false },
-        { "id": "D", "text": "HCM là anh hùng giải phóng dân tộc của VN và là một nhà văn hóa kiệt xuất của thế giới", "correct": true }
-      ], "answer": "D",
+        { "id": "C", "text": "HCM là anh hùng giải phóng của dân tộc và nhà văn hóa kiệt xuất của VN", "correct": true },
+        { "id": "D", "text": "HCM là anh hùng giải phóng dân tộc của VN và là một nhà văn hóa kiệt xuất của thế giới", "correct": false }
+      ], "answer": "C",
       "explanation": "Theo đúng văn bản Nghị quyết 24C/18.6.5 của UNESCO: vinh danh Hồ Chí Minh là “Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam”." },
 
     { "id": 13, "question": "Giai đoạn hình thành cơ bản tư tưởng về con đường cách mạng VN được tính từ:",
@@ -562,7 +562,7 @@ window.QUESTIONS = {
 
     { "id": 63, "question": "“Phải luôn nâng cao chí khí cách mạng, trung với nước, hiếu với dân, nhiệm vụ nào cũng hoàn thành, khó khăn nào cũng vượt qua, kẻ thù nào cũng đánh thắng”. Đâu là nội dung đoạn thư của HCM gửi cho lực lượng nào:",
       "options": [
-        { "id": "A", "text": "Thư gửi Quân đội nhân dân VN (1985) [năm chuẩn: 1964]", "correct": true },
+        { "id": "A", "text": "Thư gửi Quân đội nhân dân VN (1964)", "correct": true },
         { "id": "B", "text": "Thư gửi công an Nhân dân (1965)", "correct": false },
         { "id": "C", "text": "Thư gửi thanh niên (1985)", "correct": false },
         { "id": "D", "text": "Thư gửi Thiếu niên tiền phong (1985)", "correct": false }
