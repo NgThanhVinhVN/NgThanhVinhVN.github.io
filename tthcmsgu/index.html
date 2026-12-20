@@ -4,29 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Ôn Tư tưởng Hồ Chí Minh</title>
-  <meta name="description" content="Web ôn trắc nghiệm và lật thẻ Tư tưởng Hồ Chí Minh với 75 câu hỏi.">
+  <meta name="description" content="Web ôn trắc nghiệm và lật thẻ Tư tưởng Hồ Chí Minh.">
   <link rel="stylesheet" href="style.css">
   <script src="https://cdn.counter.dev/script.js" data-id="204f02c0-7777-4d92-8602-cf634c7237eb" data-utcoffset="7"></script>
 </head>
 <body>
 
-  <!-- ========== THÔNG BÁO ========== -->
   <div id="noticeModal" class="notice-modal">
     <div class="notice-box">
-      <button type="button" class="notice-x"
-              onclick="document.getElementById('noticeModal').classList.add('hidden')"
-              aria-label="Đóng">✕</button>
+      <button type="button" class="notice-x" onclick="document.getElementById('noticeModal').classList.add('hidden')" aria-label="Đóng">✕</button>
       <div class="notice-icon">📢</div>
       <h2 class="notice-title">Thông báo</h2>
       <div class="notice-content">
-        <p>Mục đích ôn môn Tư tưởng Hồ Chí Minh (SGU), chủ yếu giúp các bạn có thêm kiến thức.</p>
+        <p>Mục đích ôn môn Tư tưởng Hồ Chí Minh, chủ yếu giúp các bạn có thêm kiến thức.</p>
         <p class="notice-thanks"> Xin cảm ơn </p>
         <p class="notice-admin">Admin: <b>Nguyen Thanh Vinh</b></p>
       </div>
-      <button type="button" id="noticeCloseBtn" class="primary notice-btn"
-              onclick="document.getElementById('noticeModal').classList.add('hidden')">
-        Đã hiểu, vào ôn
-      </button>
+      <button type="button" id="noticeCloseBtn" class="primary notice-btn" onclick="document.getElementById('noticeModal').classList.add('hidden')">Đã hiểu, vào ôn</button>
     </div>
   </div>
 
@@ -35,7 +29,7 @@
       <div class="logo"><img src="https://i.pinimg.com/originals/22/e6/cc/22e6cc48795a2c55e7b8eed39d0c5034.gif" alt="ntv"></div>
       <div>
         <h1>Ôn tập Tư tưởng Hồ Chí Minh</h1>
-        <p>75 câu · Flashcard · Trắc nghiệm</p>
+        <p id="brandSub">Đang tải...</p>
       </div>
     </div>
     <button id="themeBtn" class="icon-btn" title="Đổi giao diện">☾</button>
@@ -44,23 +38,35 @@
   <main class="container">
     <section class="hero">
       <div>
-        <span class="badge">Bộ câu hỏi 75 câu</span>
+        <span class="badge" id="heroBadge">Đang tải...</span>
         <h2>Fake Quizlet kekeke</h2>
         <p>Chọn <b>Lật thẻ</b> để nhớ đáp án hoặc <b>Trắc nghiệm</b> để tự kiểm tra. Tiến độ được lưu ngay trên trình duyệt.</p>
       </div>
       <div class="stats">
-        <div><strong id="statTotal">75</strong><span>Câu</span></div>
+        <div><strong id="statTotal">0</strong><span>Câu</span></div>
         <div><strong id="statLearned">0</strong><span>Đã học</span></div>
         <div><strong id="statScore">0%</strong><span>Đúng</span></div>
       </div>
     </section>
 
     <nav class="tabs">
-      <button class="tab active" data-mode="flashcard"> Lật thẻ</button>
-      <button class="tab" data-mode="quiz"> Trắc nghiệm</button>
-      <button class="tab" data-mode="test"> Thi thử</button>
-      <button class="tab" data-mode="list"> Danh sách câu</button>
+      <button class="tab active" data-mode="flashcard">🃏 Lật thẻ</button>
+      <button class="tab" data-mode="quiz">📝 Trắc nghiệm</button>
+      <button class="tab" data-mode="test">🎯 Thi thử</button>
+      <button class="tab" data-mode="list">📚 Danh sách câu</button>
     </nav>
+
+    <section class="toolbar" style="margin-bottom: 12px;">
+      <label style="display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 700; color: var(--text);">
+        📚 Bộ đề:
+        <select id="setSelector" style="padding: 10px 12px; border-radius: 10px; border: 1.5px solid var(--border); background: var(--surface-2); color: var(--text); font-size: 14px; cursor: pointer; font-weight: 700; max-width: 320px; flex: 1; min-width: 180px;">
+          <option value="1">Đề 1 — SGU (75 câu)</option>
+          <option value="2">Đề 2 — Phần 1 (106 câu)</option>
+          <option value="3">Đề 3 — Phần 2: 107–141 (35 câu)</option>
+          <option value="4">Đề 4 — Phần 3: 142–433</option>
+        </select>
+      </label>
+    </section>
 
     <section class="toolbar">
       <div class="search-wrap">
@@ -68,7 +74,7 @@
         <input id="search" placeholder="Tìm câu hỏi, đáp án..." autocomplete="off">
       </div>
       <select id="category">
-        <option value="all">Tất cả 75 câu</option>
+        <option value="all">Tất cả câu</option>
       </select>
       <label class="checkbox-label" title="Đảo ngẫu nhiên thứ tự câu hỏi">
         <input type="checkbox" id="shuffleQuestionsToggle">
@@ -88,9 +94,8 @@
           <h3>Lật thẻ</h3>
           <p>Nhấn vào thẻ hoặc nút bên dưới để xem đáp án.</p>
         </div>
-        <div class="counter"><span id="fcCurrent">1</span> / <span id="fcTotal">75</span></div>
+        <div class="counter"><span id="fcCurrent">1</span> / <span id="fcTotal">0</span></div>
       </div>
-
       <div id="flashcard" class="flashcard" tabindex="0" aria-label="Thẻ ghi nhớ">
         <div class="face front">
           <div class="q-label">CÂU HỎI <span id="fcNum">1</span></div>
@@ -106,7 +111,6 @@
           <div class="hint">Nhấn để quay lại câu hỏi</div>
         </div>
       </div>
-
       <div class="fc-actions">
         <button id="prevBtn" class="secondary">Trước</button>
         <button id="flipBtn" class="primary">Lật thẻ</button>
@@ -127,7 +131,7 @@
           <h3>Trắc nghiệm</h3>
           <p>Chọn một đáp án. Sau khi trả lời sẽ hiện giải thích chi tiết.</p>
         </div>
-        <div class="counter"><span id="quizCurrent">1</span> / <span id="quizTotal">75</span></div>
+        <div class="counter"><span id="quizCurrent">1</span> / <span id="quizTotal">0</span></div>
       </div>
       <div class="quiz-card">
         <div class="q-label">CÂU <span id="quizNum">1</span></div>
@@ -157,14 +161,13 @@
           <div class="counter"><span id="testCurrent">0</span> / <span id="testTotal">10</span></div>
         </div>
       </div>
-
       <div id="testSetup" class="test-setup">
         <div class="test-title">Bạn muốn làm bao nhiêu câu?</div>
         <div class="test-sizes">
           <button class="test-size active" data-size="10">10 câu</button>
           <button class="test-size" data-size="20">20 câu</button>
           <button class="test-size" data-size="30">30 câu</button>
-          <button class="test-size" data-size="75">75 câu</button>
+          <button class="test-size" data-size="all">Tất cả</button>
         </div>
         <div class="test-time-setting">
           <label for="testTime">Thời gian làm bài</label>
@@ -177,7 +180,6 @@
         <div class="test-note">Câu hỏi được lấy ngẫu nhiên. Bạn có thể quay lại câu trước. Kết quả chỉ tính cho bài thi này.</div>
         <button id="startTestBtn" class="primary start-test">Bắt đầu thi →</button>
       </div>
-
       <div id="testBody" class="hidden">
         <div class="quiz-card">
           <div class="q-label">CÂU <span id="testNum">1</span></div>
@@ -193,7 +195,6 @@
         <div class="progress"><div id="testProgress"></div></div>
         <div class="test-unanswered">Đã trả lời: <b id="testAnswered">0</b>/<span id="testAnsweredTotal">10</span></div>
       </div>
-
       <div id="testResult" class="test-result hidden">
         <div class="result-title">Kết quả bài thi</div>
         <div class="result-score"><span id="testScore">0</span><small>/ <span id="testScoreTotal">10</span></small></div>
@@ -210,10 +211,10 @@
     <section id="listMode" class="mode hidden">
       <div class="mode-head">
         <div>
-          <h3>Danh sách 75 câu</h3>
+          <h3 id="listTitle">Danh sách câu</h3>
           <p>Nhấn vào một câu để mở ngay câu đó trong lật thẻ.</p>
         </div>
-        <span class="counter" id="listCount">75 câu</span>
+        <span class="counter" id="listCount">0 câu</span>
       </div>
       <div id="questionList" class="question-list"></div>
     </section>
@@ -226,6 +227,9 @@
   </footer>
 
   <script src="questions.js"></script>
+  <script src="questions2.js"></script>
+  <script src="questions3.js"></script>
+  <script src="questions4.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
